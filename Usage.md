@@ -56,7 +56,7 @@ Print the bitmap matrix to `stdout`.
 * `D_LIST` - print adjacency list
 * `D_READ` - print in human-readable format (WIP)
 
-### Sample Usage
+#### Sample Usage
 Print matrix only:
 ```C
 bmgraph_t g = mkgraph(10);
