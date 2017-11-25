@@ -1,5 +1,3 @@
-# Usage
-
 Detailed usage of each function can be found here.
 
 ## Data types
